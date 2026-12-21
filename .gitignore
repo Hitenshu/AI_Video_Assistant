@@ -1,0 +1,24 @@
+
+# Environment
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated audio/video
+downloads/
+audio_chunks/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
