@@ -1,12 +1,9 @@
 
 import os
 import yt_dlp
-import static_ffmpeg
 
 from pydub import AudioSegment
 
-# Make FFmpeg and FFprobe available to Python
-static_ffmpeg.add_paths()
 
 # Create folders
 DOWNLOAD_DIR = "downloads"
